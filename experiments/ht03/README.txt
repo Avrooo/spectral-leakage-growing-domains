@@ -1,0 +1,4 @@
+HT03-B lightweight one-dimensional verification
+Run: python verify.py
+Dependencies: Python 3, NumPy, SciPy.
+The script writes results.csv alongside itself. All runs use homogeneous linear conduction with Robin cooling at the left and zero flux at the right. Except for the dimensional coercivity cross-check, coefficients are dimensionless c=k=h=1. The independent continuum references are the analytic Robin-Neumann eigenmode and a 100-term eigenfunction expansion of the step initial data at t=0.01. Temporal errors are against exact-in-time propagation of the assembled semidiscrete system. The repeated-deposition test uses nested, aligned meshes and checks balance identities, not error against an independent continuum solution. Float64 computations are not interval-certified. No real printer data are used.

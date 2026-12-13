@@ -1,0 +1,216 @@
+[
+  {
+    "test": "space",
+    "n": 8,
+    "dofs": 81,
+    "steps": 32,
+    "error": 0.008185357156696445,
+    "order": null
+  },
+  {
+    "test": "space",
+    "n": 16,
+    "dofs": 289,
+    "steps": 128,
+    "error": 0.0020696425044979165,
+    "order": 1.9836637798264396
+  },
+  {
+    "test": "space",
+    "n": 32,
+    "dofs": 1089,
+    "steps": 512,
+    "error": 0.0005190431048345426,
+    "order": 1.9954553284597234
+  },
+  {
+    "test": "space",
+    "n": 64,
+    "dofs": 4225,
+    "steps": 2048,
+    "error": 0.00012987336430019444,
+    "order": 1.9987487755561106
+  },
+  {
+    "test": "independent",
+    "mass": 0.0,
+    "stiffness": 8.881784197001252e-16,
+    "max_temperature": 3.885780586188048e-16
+  },
+  {
+    "test": "patch",
+    "residual": 1.3597361046790196e-14,
+    "max_temperature": 4.440892098500626e-15
+  },
+  {
+    "test": "time",
+    "method": "BE",
+    "steps": 10,
+    "error": 0.025219463726309743,
+    "order": null
+  },
+  {
+    "test": "time",
+    "method": "BE",
+    "steps": 20,
+    "error": 0.012866697712221915,
+    "order": 0.9708957703244956
+  },
+  {
+    "test": "time",
+    "method": "BE",
+    "steps": 40,
+    "error": 0.006499554971698398,
+    "order": 0.9852289833306936
+  },
+  {
+    "test": "time",
+    "method": "BE",
+    "steps": 80,
+    "error": 0.003266579144123103,
+    "order": 0.9925603449403779
+  },
+  {
+    "test": "time",
+    "method": "CN",
+    "steps": 10,
+    "error": 0.000734341654486484,
+    "order": null
+  },
+  {
+    "test": "time",
+    "method": "CN",
+    "steps": 20,
+    "error": 0.00018327533455991544,
+    "order": 2.0024387980090683
+  },
+  {
+    "test": "time",
+    "method": "CN",
+    "steps": 40,
+    "error": 4.579951150188969e-05,
+    "order": 2.000608523394976
+  },
+  {
+    "test": "time",
+    "method": "CN",
+    "steps": 80,
+    "error": 1.1448671142541198e-05,
+    "order": 2.00015205746144
+  },
+  {
+    "test": "time",
+    "method": "RAN",
+    "steps": 10,
+    "error": 0.0005831611752802269,
+    "order": null
+  },
+  {
+    "test": "time",
+    "method": "RAN",
+    "steps": 20,
+    "error": 0.00014533396867011473,
+    "order": 2.0045227324193893
+  },
+  {
+    "test": "time",
+    "method": "RAN",
+    "steps": 40,
+    "error": 3.6305101314100446e-05,
+    "order": 2.001127757121112
+  },
+  {
+    "test": "time",
+    "method": "RAN",
+    "steps": 80,
+    "error": 9.074502911678722e-06,
+    "order": 2.000281757285441
+  },
+  {
+    "test": "balance",
+    "heat": 2.4863805133702732e-17,
+    "energy": 2.5153490401663703e-17
+  },
+  {
+    "test": "topology",
+    "dimension": 2,
+    "state": "half",
+    "dofs": 15,
+    "elements": 16,
+    "volume": 0.5,
+    "boundary_measure": 3.0,
+    "top_measure": 1.0,
+    "constant_error": 6.661338147750939e-16
+  },
+  {
+    "test": "topology",
+    "dimension": 2,
+    "state": "full",
+    "dofs": 25,
+    "elements": 32,
+    "volume": 1.0,
+    "boundary_measure": 4.0,
+    "top_measure": 1.0,
+    "constant_error": 6.661338147750939e-16
+  },
+  {
+    "test": "topology",
+    "dimension": 3,
+    "state": "half",
+    "dofs": 75,
+    "elements": 192,
+    "volume": 0.5000000000000002,
+    "boundary_measure": 4.0,
+    "top_measure": 1.0,
+    "constant_error": 1.1102230246251565e-15
+  },
+  {
+    "test": "topology",
+    "dimension": 3,
+    "state": "full",
+    "dofs": 125,
+    "elements": 384,
+    "volume": 1.0000000000000004,
+    "boundary_measure": 6.0,
+    "top_measure": 1.0,
+    "constant_error": 2.3314683517128287e-15
+  },
+  {
+    "test": "heterogeneous_patch",
+    "capacity": 3.5000000000000018,
+    "residual": 2.130390050208038e-14,
+    "max_temperature": 6.661338147750939e-15
+  },
+  {
+    "test": "3d_tensor_patch",
+    "dofs": 120,
+    "elements": 360,
+    "residual": 2.772140828860663e-14,
+    "max_temperature": 1.1546319456101628e-14
+  },
+  {
+    "test": "assembly_benchmark",
+    "dofs": 2401,
+    "elements": 4608,
+    "vectorized_s": 0.01172549800003253,
+    "loop_s": 0.3560466379999525,
+    "speedup": 30.365161291994994
+  },
+  {
+    "test": "factor_timing",
+    "cache": false,
+    "seconds": 0.5858331310000722,
+    "factorizations": 100
+  },
+  {
+    "test": "factor_timing",
+    "cache": true,
+    "seconds": 0.024468653999974777,
+    "factorizations": 1
+  },
+  {
+    "test": "factor_comparison",
+    "speedup": 23.94218868764404,
+    "max_temperature": 0.0
+  }
+]

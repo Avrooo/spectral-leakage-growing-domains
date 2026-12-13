@@ -1,0 +1,23 @@
+{
+  "title": "Spectral leakage-aware a posteriori error certification for finite element approximation of heat conduction on growing domains \u2014 computational code and data",
+  "description": "Reproducibility archive accompanying the JCAM manuscript V2. Includes finite element solvers, exact- and approximate-mode spectral leakage estimates, residual certification, discontinuous deposition benchmarks, baseline comparisons, raw numerical results, and figure-generation scripts. Numerical certification is conditional on the mathematical assumptions and valid residual and spectral bounds; computations use ordinary floating-point arithmetic.",
+  "creators": [
+    {
+      "name": "Avro, Sakib Shahrear",
+      "affiliation": "The University of Texas at El Paso"
+    }
+  ],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "finite element method",
+    "a posteriori error estimation",
+    "spectral leakage",
+    "heat conduction",
+    "growing domains",
+    "material activation",
+    "reproducibility"
+  ]
+}
